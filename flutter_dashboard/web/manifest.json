@@ -1,0 +1,9 @@
+{
+  "name": "NeuroFX",
+  "short_name": "NeuroFX",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121220",
+  "theme_color": "#2196F3",
+  "description": "Hybrid AI Forex Forecasting Dashboard"
+}
